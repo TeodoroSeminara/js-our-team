@@ -38,24 +38,24 @@ const teamMembers = [
 ];
 
 // Variabile collegata al file html
-const cardContainer = document.getElementById("card-container");
+const cardContainer = document.getElementById("container-card");
 
-let card ="";
+let card = "";
 // ciclo per prendere gli oggetti all'iterno dell'array 
 
 for (let i = 0; i < teamMembers.length; i++) {
   let element = teamMembers[i];
-   card += addCard(element);
+  card += addCard(element);
 
 
 }
 // output
-  cardContainer.innerHTML = card;
+cardContainer.innerHTML = card;
 // creo funzione per aggiungere gli oggetti alla pagina html
 
 function addCard(input) {
-  const {name, role, email, img} = input;  
-  const cardHtml = `<div class="card mb-4" style="max-width: 540px;">
+  const { name, role, email, img } = input;
+  const cardHtml = `<div class="card mb-3 col-4" style="max-width: 540px;">
                     <div class="row g-0">
                         <div class="col-sm-4">
                             <img src="${img}" class="img-fluid rounded-start" alt="${name}">
@@ -71,4 +71,3 @@ function addCard(input) {
                 </div>`;
   return cardHtml
 }
-

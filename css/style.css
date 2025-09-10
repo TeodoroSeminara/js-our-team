@@ -1,3 +1,16 @@
-/* img {
-    width: 100%;
-} */
+.my-border {
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+h1 {
+    margin: 0 auto;
+    font-size: 4rem;
+    color: rgb(176, 12, 176);
+    margin-bottom: 20px;
+}
+
+.text-container {
+    text-align: center;
+    margin: 0 30px;
+}
